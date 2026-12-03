@@ -1,92 +1,201 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TIKTOK USERNAME HUNTER</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CART3R HUNTER</title>
 <style>
-:root{--bg:#070707;--panel:#111;--red:#ff2638;--muted:#aaa;--line:#4b1119;--green:#42e69a}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#26070d 0,#090909 48%,#050505 100%);color:#f5f5f5;font-family:system-ui,-apple-system,Segoe UI,Tahoma,sans-serif;min-height:100vh}
-.wrap{max-width:1050px;margin:auto;padding:28px 16px 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:20px}
-.brand{font-weight:900;letter-spacing:1.5px;color:#fff;font-size:clamp(20px,4vw,30px)}.brand span{color:var(--red);text-shadow:0 0 18px #ff263877}
-.badge{border:1px solid #7b1825;color:#ff6876;border-radius:99px;padding:7px 12px;font-size:12px}
-h1{font-size:clamp(25px,5vw,42px);margin:28px 0 8px}h1 b{color:var(--red);text-shadow:0 0 22px #ff263855}.sub{color:var(--muted);margin:0 0 24px}
-.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}.card{background:linear-gradient(145deg,#151515,#0c0c0c);border:1px solid #43121a;border-radius:18px;padding:20px;box-shadow:0 10px 35px #0008,0 0 18px #ff1e3010}
-.card h2{font-size:17px;margin:0 0 16px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-label{display:block;color:#c9c9c9;font-size:13px;margin-bottom:7px}input,select{width:100%;background:#080808;color:#fff;border:1px solid #48202a;border-radius:10px;padding:12px;font:inherit;outline:none}input:focus,select:focus{border-color:var(--red);box-shadow:0 0 0 3px #ff26381c}
-.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}button,.btn{border:0;border-radius:10px;padding:11px 16px;font:700 14px system-ui;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:.2s}
-.primary{background:var(--red);color:#fff;box-shadow:0 0 20px #ff263833}.primary:hover{filter:brightness(1.15);transform:translateY(-1px)}.secondary{background:#211014;color:#ff8791;border:1px solid #70202d}.ghost{background:#1b1b1b;color:#ddd;border:1px solid #333}
-.note{font-size:12px;line-height:1.7;color:#aaa;margin:13px 0 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.stat{background:#090909;border:1px solid #2c171b;border-radius:12px;padding:13px}.stat strong{display:block;font-size:24px;color:var(--red)}.stat span{font-size:12px;color:#aaa}
-.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin:20px 0 12px}.toolbar input{max-width:270px}.results{border:1px solid #3d171e;border-radius:14px;overflow:hidden;background:#090909}
-.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-bottom:1px solid #241317}.row:last-child{border:0}.handle{direction:ltr;font-weight:750;letter-spacing:.3px}.status{font-size:11px;color:#ffd36a;background:#30250e;border:1px solid #5c4617;padding:5px 8px;border-radius:99px;white-space:nowrap}.rowactions{display:flex;gap:7px}.small{padding:7px 10px;font-size:12px}.empty{text-align:center;color:#777;padding:28px}
-footer{margin-top:18px;color:#777;font-size:12px;text-align:center}
-@media(max-width:760px){.grid{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr 1fr}}@media(max-width:430px){.formgrid{grid-template-columns:1fr}.row{align-items:flex-start}.rowactions{flex-direction:column}}
+*{box-sizing:border-box}
+body{
+ margin:0;padding:22px;background:#090b12;color:#fff;
+ font-family:Arial,sans-serif;text-align:center
+}
+.container{
+ max-width:500px;margin:35px auto;padding:24px;
+ background:#151925;border:1px solid #30384b;
+ border-radius:20px
+}
+h1{color:#55e6ff;font-size:30px;margin-bottom:5px}
+.sub{color:#9da9bd;margin-bottom:25px}
+button,select,input{
+ width:100%;padding:14px;margin:7px 0;
+ border:0;border-radius:10px;font-size:16px
+}
+button{background:#55e6ff;color:#071019;font-weight:bold;cursor:pointer}
+.platforms{display:flex;gap:10px}
+.platforms button{width:50%;background:#30384b;color:white}
+.platforms button.active{background:#55e6ff;color:#071019}
+input,select{background:#242c3c;color:white;border:1px solid #414b60}
+#results{margin-top:20px}
+.item{
+ display:flex;align-items:center;justify-content:space-between;
+ gap:8px;background:#242c3c;padding:12px;margin:8px 0;
+ border-radius:10px;direction:ltr
+}
+.item span{font-size:17px;overflow-wrap:anywhere}
+.item button{width:auto;margin:0;padding:9px;font-size:13px}
+.small{color:#9da9bd;font-size:12px;line-height:1.7}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header class="top"><div class="brand">CART3R<span>.JAILBREAK</span></div><div class="badge">TIKTOK USERNAME HUNTER · v1.0</div></header>
-<h1>USERNAME <b>HUNTER</b></h1>
-<p class="sub">مولّد أسماء مستخدمين مع أدوات تنظيم وفحص يدوي.</p>
-<div class="grid">
-<section class="card">
-<h2>⚙ إعدادات التوليد</h2>
-<div class="formgrid">
-<div><label for="length">طول اليوزر</label><select id="length"><option value="3">3 خانات</option><option value="4" selected>4 خانات</option><option value="5">5 خانات</option><option value="6">6 خانات</option><option value="7">7 خانات</option></select></div>
-<div><label for="count">عدد النتائج</label><select id="count"><option>10</option><option selected>25</option><option>50</option><option>100</option></select></div>
-<div><label for="style">نوع اليوزر</label><select id="style"><option value="mixed">حروف وأرقام</option><option value="letters">حروف فقط</option><option value="digits">أرقام فقط</option><option value="double">حروف مكررة</option><option value="dot">مع نقطة أو شرطة سفلية</option></select></div>
-<div><label for="starts">يبدأ بـ (اختياري)</label><input id="starts" maxlength="7" placeholder="مثال: x"></div>
+<div class="container">
+ <h1>CART3R HUNTER</h1>
+ <div class="sub">USERNAME GENERATOR</div>
+
+ <div class="platforms">
+  <button id="tiktok" class="active" onclick="setPlatform('TikTok')">TikTok</button>
+  <button id="snap" onclick="setPlatform('Snapchat')">Snapchat</button>
+ </div>
+
+ <p id="info" class="small">اختر إعدادات اليوزر</p>
+
+ <select id="length">
+  <option value="2">حرفين</option>
+  <option value="3">3 خانات</option>
+  <option value="4">4 خانات</option>
+  <option value="5">5 خانات</option>
+  <option value="6">6 خانات</option>
+  <option value="7">7 خانات</option>
+ </select>
+
+ <select id="type">
+  <option value="mixed">حروف وأرقام</option>
+  <option value="letters">حروف فقط</option>
+  <option value="numbers">أرقام فقط</option>
+  <option value="repeat">حروف مكررة</option>
+ </select>
+
+ <input id="prefix" placeholder="بادئة اختيارية مثل cart">
+
+ <select id="quantity">
+  <option value="10">10 يوزرات</option>
+  <option value="25">25 يوزر</option>
+  <option value="50">50 يوزر</option>
+  <option value="100">100 يوزر</option>
+ </select>
+
+ <button onclick="generate()">اصنع اليوزرات</button>
+ <button onclick="copyAll()">نسخ الكل</button>
+ <button onclick="downloadTxt()">حفظ TXT</button>
+
+ <div id="results"></div>
+ <p class="small">
+  الفحص يفتح صفحة المنصة للتحقق يدويًا. لا يوجد فحص تلقائي للتوفر.
+ </p>
 </div>
-<div class="actions"><button class="primary" id="generate">⚡ توليد اليوزرات</button><button class="secondary" id="clear">مسح النتائج</button></div>
-<p class="note">يتم إنشاء اقتراحات أسماء فقط. لا يتم حجز الاسم أو التأكد آلياً من توفره.</p>
-</section>
-<section class="card">
-<h2>▣ حالة النظام</h2>
-<div class="stats"><div class="stat"><strong id="total">0</strong><span>إجمالي النتائج</span></div><div class="stat"><strong id="shown">0</strong><span>المعروض</span></div><div class="stat"><strong>LOCAL</strong><span>توليد محلي</span></div></div>
-<p class="note" style="margin-top:18px">TikTok لا يوفّر واجهة عامة موثوقة لفحص توفر أسماء المستخدمين. استخدم زر «تحقق يدوياً» لفتح صفحة TikTok، ثم حدّث حالة الاسم بنفسك.</p>
-<a class="btn secondary" style="margin-top:8px" href="https://www.tiktok.com/signup" target="_blank" rel="noopener">فتح صفحة التسجيل الرسمية ↗</a>
-</section>
-</div>
-<div class="toolbar"><h2 style="margin:0;font-size:17px">⌕ النتائج</h2><input id="filter" placeholder="ابحث في النتائج..."></div>
-<div class="results" id="results"><div class="empty">اضغط «توليد اليوزرات» للبدء.</div></div>
-<div class="actions"><button class="secondary" id="export">حفظ TXT</button><button class="ghost" id="copyAll">نسخ الكل</button></div>
-<footer>استخدم الأداة باعتدال، واحترم شروط TikTok وحدود خدماته.</footer>
-</div>
+
 <script>
-const $=id=>document.getElementById(id);let names=[];
-const letters='abcdefghijklmnopqrstuvwxyz',digits='0123456789';
-function pick(s){return s[Math.floor(Math.random()*s.length)]}
-function makeName(n,style,prefix){
- let pool=style==='digits'?digits:style==='letters'||style==='double'?'abcdefghijklmnopqrstuvwxyz':'abcdefghijklmnopqrstuvwxyz0123456789';
- let out=prefix.toLowerCase().replace(/[^a-z0-9._]/g,'').slice(0,n);
- if(style==='double'&&n>0){let c=pick(letters);out=(c+c+Array.from({length:Math.max(0,n-2)},()=>pick(letters)).join('')).slice(0,n)}
- else if(style==='dot'&&n>=3){let chars=Array.from({length:n},()=>pick(letters+digits));chars[1]=Math.random()<.5?'.':'_';out=chars.join('')}
- else while(out.length<n)out+=pick(pool);
- return out.slice(0,n);
+let platform = "TikTok";
+let usernames = [];
+
+function setPlatform(name){
+ platform = name;
+ document.getElementById("tiktok").classList.toggle("active",name==="TikTok");
+ document.getElementById("snap").classList.toggle("active",name==="Snapchat");
+
+ const length = document.getElementById("length");
+ if(name==="Snapchat" && Number(length.value)<3) length.value="3";
+ if(name==="TikTok" && Number(length.value)>7) length.value="7";
+
+ length.querySelector('option[value="2"]').disabled = name==="Snapchat";
+ document.getElementById("info").textContent =
+ name==="Snapchat"
+ ? "سناب شات: اليوزر يبدأ بحرف، والحد الأدنى 3 خانات."
+ : "تيك توك: اختر طول اليوزر ونوعه.";
 }
-function render(){
- let q=$('filter').value.trim().toLowerCase(),filtered=names.filter(x=>x.name.includes(q));
- $('total').textContent=names.length;$('shown').textContent=filtered.length;
- if(!filtered.length){$('results').innerHTML='<div class="empty">لا توجد نتائج مطابقة.</div>';return}
- $('results').innerHTML=filtered.map(x=>`<div class="row"><div><div class="handle">@${x.name}</div><span class="status">${x.status}</span></div><div class="rowactions"><button class="ghost small" data-copy="${x.name}">نسخ</button><button class="secondary small" data-check="${x.name}">تحقق يدوياً</button></div></div>`).join('');
+
+function randomChar(chars){
+ return chars[Math.floor(Math.random()*chars.length)];
 }
-$('generate').onclick=()=>{
- const n=+$('length').value,count=+$('count').value,style=$('style').value,prefix=$('starts').value;
- if(prefix.length>n){alert('البادئة أطول من طول اليوزر المحدد.');return}
- const set=new Set(names.map(x=>x.name));let attempts=0;
- while(names.length<Math.min(count+set.size,500)&&attempts<5000){let s=makeName(n,style,prefix);if(s.length===n&&!set.has(s)){set.add(s);names.push({name:s,status:'غير متحقق'});}attempts++}
- render();
-};
-$('clear').onclick=()=>{names=[];render()};
-$('filter').oninput=render;
-$('results').onclick=async e=>{
- const c=e.target.dataset.copy,check=e.target.dataset.check;
- if(c){await navigator.clipboard.writeText(c);e.target.textContent='تم';}
- if(check){window.open('https://www.tiktok.com/@'+encodeURIComponent(check),'_blank','noopener');}
-};
-$('copyAll').onclick=async()=>{if(!names.length)return alert('لا توجد نتائج لنسخها');await navigator.clipboard.writeText(names.map(x=>'@'+x.name).join('\n'));alert('تم نسخ جميع اليوزرات')};
-$('export').onclick=()=>{if(!names.length)return alert('لا توجد نتائج للحفظ');let blob=new Blob([names.map(x=>'@'+x.name+' - '+x.status).join('\n')],{type:'text/plain;charset=utf-8'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='tiktok-usernames.txt';a.click();URL.revokeObjectURL(a.href)};
-render();
+
+function makeUsername(){
+ let len = Number(document.getElementById("length").value);
+ let type = document.getElementById("type").value;
+ let prefix = document.getElementById("prefix").value
+  .toLowerCase().replace(/[^a-z0-9]/g,"");
+
+ let chars = type==="letters" ? "abcdefghijklmnopqrstuvwxyz" :
+ type==="numbers" ? "0123456789" :
+ "abcdefghijklmnopqrstuvwxyz0123456789";
+
+ let name = "";
+ if(type==="repeat"){
+  let c=randomChar("abcdefghijklmnopqrstuvwxyz");
+  name=c.repeat(len);
+ } else {
+  for(let i=0;i<len;i++) name+=randomChar(chars);
+ }
+
+ name=prefix+name;
+
+ if(platform==="Snapchat"){
+  name=name.replace(/[^a-z0-9_]/g,"");
+  if(!/^[a-z]/.test(name)) name="c"+name;
+ }
+ return name;
+}
+
+function generate(){
+ let qty=Number(document.getElementById("quantity").value);
+ let len=Number(document.getElementById("length").value);
+
+ if(platform==="Snapchat" && len<3){
+  alert("سناب شات يحتاج 3 خانات على الأقل");
+  return;
+ }
+
+ usernames=[];
+ while(usernames.length<qty){
+  let name=makeUsername();
+  if(!usernames.includes(name)) usernames.push(name);
+ }
+
+ let box=document.getElementById("results");
+ box.innerHTML="";
+ usernames.forEach(name=>{
+  let row=document.createElement("div");
+  row.className="item";
+
+  let span=document.createElement("span");
+  span.textContent=name;
+
+  let copy=document.createElement("button");
+  copy.textContent="نسخ";
+  copy.onclick=()=>navigator.clipboard.writeText(name);
+
+  let check=document.createElement("button");
+  check.textContent="فحص يدوي";
+  check.onclick=()=>checkName(name);
+
+  row.append(span,copy,check);
+  box.appendChild(row);
+ });
+}
+
+function checkName(name){
+ let url=platform==="TikTok"
+ ? "https://www.tiktok.com/@"+name
+ : "https://www.snapchat.com/add/"+name;
+ window.open(url,"_blank");
+}
+
+function copyAll(){
+ if(!usernames.length)return alert("ولّد يوزرات أولاً");
+ navigator.clipboard.writeText(usernames.join("\n"));
+ alert("تم نسخ اليوزرات");
+}
+
+function downloadTxt(){
+ if(!usernames.length)return alert("ولّد يوزرات أولاً");
+ let file=new Blob([usernames.join("\n")],{type:"text/plain"});
+ let a=document.createElement("a");
+ a.href=URL.createObjectURL(file);
+ a.download="CART3R-HUNTER.txt";
+ a.click();
+ URL.revokeObjectURL(a.href);
+}
+
+setPlatform("TikTok");
 </script>
 </body>
 </html>
